@@ -1,0 +1,2 @@
+# fight-for-humanity-game
+
